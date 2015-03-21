@@ -36,7 +36,30 @@ Get rooms user :username is a member of.
     "meta": {
         "code": 200
     },
-    "data": [room]
+    "data": [
+        {
+            "rid": "955d0efbfe995480798028ee9637f130",
+            "title": "Meerkat Raises $12M From Greylock At A $40M Valuation",
+            "location": {
+                "lat": 42.6915,
+                "lng": -83.3876,
+                "radius": 500
+            },
+            "author": {
+                "uid": "0603152c09e0d7e37ad35bf8105df067",
+                "username": "tyler",
+                "email": "tylerwaltze@gmail.com",
+            },
+            "topic": {
+                "type": "url",
+                "content": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
+            },
+            "members": 36,
+            "newComments": 4,
+            "member": true,
+            "createdAt": "2015-03-21 09:30:26.123+07:00"
+        }
+    ]
 }
 ```
 
@@ -222,9 +245,9 @@ Get basic information about a venue.
             "username": "tyler",
             "email": "tylerwaltze@gmail.com",
         },
-        "content": {
+        "topic": {
             "type": "url",
-            "topic": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
+            "data": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
         },
         "members": 36,
         "newComments": 4,
@@ -312,9 +335,9 @@ Get venues nearby a designated lat/lng.
                 "username": "tyler",
                 "email": "tylerwaltze@gmail.com",
             },
-            "content": {
+            "topic": {
                 "type": "url",
-                "topic": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
+                "content": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
             },
             "members": 36,
             "newComments": 4,
@@ -353,9 +376,9 @@ Create a room.
             "username": "tyler",
             "email": "tylerwaltze@gmail.com",
         },
-        "content": {
+        "topic": {
             "type": "url",
-            "topic": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
+            "content": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
         },
         "members": 36,
         "newComments": 4,
@@ -391,9 +414,9 @@ Update a room.
             "username": "tyler",
             "email": "tylerwaltze@gmail.com",
         },
-        "content": {
+        "topic": {
             "type": "url",
-            "topic": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
+            "content": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
         },
         "members": 36,
         "newComments": 4,
