@@ -20,7 +20,7 @@ Get basic information about a user.
         "uid": "0603152c09e0d7e37ad35bf8105df067",
         "username": "tyler",
         "email": "tylerwaltze@gmail.com",
-        "rooms": [rid]
+        "rooms": ["955d0efbfe995480798028ee9637f130", "3858f62230ac3c915f300c664312c63f"]
     }
 }
 ```
