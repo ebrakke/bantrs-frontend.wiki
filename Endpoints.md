@@ -57,6 +57,7 @@ Get rooms user :username is a member of.
             "members": 36,
             "newComments": 4,
             "member": true,
+            "archived": false,
             "createdAt": "2015-03-21 09:30:26.123+07:00"
         }
     ]
@@ -77,8 +78,11 @@ Create a user.
         "code": 200
     },
     "data": {
-        "uid": "0603152c09e0d7e37ad35bf8105df067",
-        "username": "tyler",
+        "user": {
+            "uid": "0603152c09e0d7e37ad35bf8105df067",
+            "username": "tyler",
+            "email": "tylerwaltze@gmail.com"
+        },
         "authToken": "c6661bce231c16208b2c8bd8e6e17d8c51ef392ad3a5d61bc80bd9f4ada30e54"
     }
 }
@@ -104,22 +108,6 @@ Authenticate a user and their credentials.
         },
         "authToken": "c6661bce231c16208b2c8bd8e6e17d8c51ef392ad3a5d61bc80bd9f4ada30e54"
     }
-}
-```
-
-**GET: /user/auth/validate**
-
-Validate a user's current authToken
-
-* username : Username of user.
-* authToken : Auth token of user.
-
-```json
-{
-    "meta": {
-        "code": 200
-    },
-    "data": true
 }
 ```
 
@@ -153,7 +141,7 @@ Update authorized user. _Requires authorized user._
 
 **GET: /comment/:id**
 
-Get a comment object.
+Get a comment object. _Requires authorized user._
 
 * id : ID of comment to retrieve.
 
@@ -185,7 +173,7 @@ Get a comment object.
 
 **POST: /comment**
 
-Create a comment.
+Create a comment. _Requires authorized user._
 
 * comment : Comment the user is posting.
 * room : rid of room the comment is being posted to.
@@ -223,9 +211,9 @@ Create a comment.
 
 **GET: /room/:id**
 
-Get basic information about a venue.
+Get basic information about a room.
 
-* id : ID of venue to retrieve.
+* id : ID of room to retrieve.
 
 ```json
 {
@@ -252,6 +240,7 @@ Get basic information about a venue.
         "members": 36,
         "newComments": 4,
         "member": true,
+        "archived": false,
         "createdAt": "2015-03-21 09:30:26.123+07:00"
     }
 }
@@ -310,7 +299,7 @@ Get room :id's members.
 
 **GET: /room/discover**
 
-Get venues nearby a designated lat/lng.
+Get rooms the designated lat/lng fall within.
 
 * lat : Latitude of location to search from.
 * lng : Longitude of location to search from.
@@ -342,6 +331,7 @@ Get venues nearby a designated lat/lng.
             "members": 36,
             "newComments": 4,
             "member": true,
+            "archived": false,
             "createdAt": "2015-03-21 09:30:26.123+07:00"
         }
     ]
@@ -350,7 +340,7 @@ Get venues nearby a designated lat/lng.
 
 **POST: /room**
 
-Create a room.
+Create a room. _Requires authorized user._
 
 * title : Title of room.
 * topic : Room's topic
@@ -383,6 +373,7 @@ Create a room.
         "members": 36,
         "newComments": 4,
         "member": true,
+        "archived": false,
         "createdAt": "2015-03-21 09:30:26.123+07:00"
     }
 }
@@ -390,11 +381,11 @@ Create a room.
 
 **POST: /room/:id**
 
-Update a room.
+Update a room. _Requires authorized user._
 
 * rid : rid of room to update
-* title : Title of room.
-* radius : Radius from lat and lng that room will be available to.
+* title : Title of room. _Optional_
+* radius : Radius from lat and lng that room will be available to. _Optional_
 
 ```json
 {
@@ -421,6 +412,7 @@ Update a room.
         "members": 36,
         "newComments": 4,
         "member": true,
+        "archived": false,
         "createdAt": "2015-03-21 09:30:26.123+07:00"
     }
 }
@@ -428,7 +420,7 @@ Update a room.
 
 **POST: /room/:id/join**
 
-Join a room.
+Join a room. _Requires authorized user._
 
 * lat : Latitude of the user attempting to join room :id.
 * lng : Longitude of the user attempting to join room :id.
@@ -458,6 +450,7 @@ Join a room.
         "members": 36,
         "newComments": 4,
         "member": true,
+        "archived": false,
         "createdAt": "2015-03-21 09:30:26.123+07:00"
     }
 }
@@ -465,7 +458,7 @@ Join a room.
 
 **POST: /room/:id/archive**
 
-Archive a room a user is a member of.
+Archive a room a user is a member of. _Requires authorized user._
 
 ```json
 {
