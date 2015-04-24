@@ -30,7 +30,7 @@ Get basic information about a user.
 Get rooms user :username is a member of.
 
 * username : username of user to retrieve.
-* archived : Get only rooms a user has archived _Optional_
+* archived : Get only rooms a user has archived. _Optional_
 
 ```json
 {
