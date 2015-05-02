@@ -32,7 +32,7 @@ Special Requirements | Need location enabled
 Assumptions | User has internet and has allowed access to their location
 Notes and Issues | Figuring out the layout of the map view
 
-** Revision History **
+**Revision History**
 
 
 Name | Date | Reason for Change | Version  
@@ -64,7 +64,7 @@ Special Requirements | Need location enabled, user logged in
 Assumptions | User has an internet connection.  User is interested in sharing content and conversing with others nearby
 Notes and Issues | Potential for duplicate topics.  Readily accessible across the web application while logged in.
 
-** Revision History **
+**Revision History**
 
 Name | Date | Reason for Change | Version  
 ---|---|---|---
@@ -92,7 +92,7 @@ Special Requirements | Need location enabled.
 Assumptions | User has an internet connection.  Users care about the content that is posted to a room.
 Notes and Issues | How rooms get deleted.  Message style vs. comment style
 
-** Revision History **
+**Revision History**
 
 Name | Date | Reason for Change | Version  
 ---|---|---|---
@@ -121,7 +121,7 @@ Special Requirements | Need location enabled.
 Assumptions | User has an internet connection.  Users want to save rooms
 Notes and Issues | Do we actually want to delete rooms?
 
-** Revision History **
+**Revision History**
 
 Name | Date | Reason for Change | Version  
 ---|---|---|---
