@@ -10,7 +10,6 @@ A model has:
 * password
 * email
 * uid
-* auth
 
 
 ### Private Methods
@@ -19,26 +18,16 @@ A model has:
  * password (hashed)
  * email  
 
-**On error** If the username already exists, a "Username already exists" error will be returned.  
+**On error** return the DB error.  
 **On success** nothing will be returned.
 
-*getId*: Get the uid of a user.  The User object must have a username.  
-**On success** The uid will be returned
-
-*getRooms*: Get the rids associated with a user.  The user object must have a uid.  
-**On success** a list of room ids will be returned
-
 *update*: Update an existing user in the database.  A user object with the updated credentials is required to update.  The update will occur based on uid.  
-**On success** nothing will be returned
 
-*delete*: Delete a user from the database.  The user object must have a uid.  
-**On success** nothing will be returned
+*updateAuth*: When user updates their password, they will also have to update their auth token.  This will update the user's bantrsauth in the DB/
 
-*createAuthToken*: Put an auth token into the database.  The user object must have a uid and an auth  
-**On success** Nothing will be returned
+*createAuthToken*: Put an auth token into the database.  The user object must have a uid and an auth.  
 
-*getAuthToken*: Get the auth token associated with a user.  The user object must have a uid.  
-**On success** return the auth token
+*getAuthToken*: Get the auth token associated with a user. The user object must have a uid.  
 
 ### Public Methods
 *getByUsername*: Get a user object by the username.  
