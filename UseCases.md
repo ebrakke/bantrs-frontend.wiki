@@ -14,7 +14,7 @@ ID | Primary Actor | Use Case Title
 **Created By**: Erik Brakke  
 **Date Created**: 3/15/2015
 
-||
+Category | Description
 :---|:---
 Actors | User
 Description | A page where users can discover rooms on a map
