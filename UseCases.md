@@ -15,7 +15,7 @@ ID | Primary Actor | Use Case Title
 **Date Created**: 3/15/2015
 
 ||
----|---
+:---|:---
 Actors | User
 Description | A page where users can discover rooms on a map
 Trigger | User has logged in and clicked on the "Discover" button from the front page.<br> A user's latitude and longitude must be gathered as well
