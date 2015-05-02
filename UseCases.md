@@ -14,7 +14,7 @@ ID | Primary Actor | Use Case Title
 **Created By**: Erik Brakke  
 **Date Created**: 3/15/2015
 
-||
+Category | Description
 :---|:---
 Actors | User
 Description | A page where users can discover rooms on a map
@@ -46,7 +46,7 @@ Erik Brakke | 3/15/2015 | Added proper numbering | 1.1
 **Created By**: Logan Bernard  
 **Date Created**: 3/15/2015  
 
-||
+Category | Description
 ---|---
 Actors | Users
 Description | Creation of a topic to spark conversation
@@ -74,7 +74,7 @@ Name | Date | Reason for Change | Version
 **Created By**: Erik Brakke  
 **Date Created**: 2/25/2015  
 
-||
+Category | Description
 ---|---
 Actors | Users
 Description | A page to communicate about a specific topic with other users
@@ -103,7 +103,7 @@ Erik | 3/15/2015 | Added proper numbering | 1.1
 **Created By**: Erik Brakke  
 **Date Created**: 5/02/2015  
 
-||
+Category | Description
 ---|---
 Actors | Users
 Description | The homepage where a user can see all of his active rooms
