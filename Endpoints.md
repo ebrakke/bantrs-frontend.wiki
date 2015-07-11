@@ -236,7 +236,7 @@ Get basic information about a room.
         },
         "topic": {
             "type": "url",
-            "data": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
+            "content": "http://techcrunch.com/2015/03/20/live-now-meerkat-raises-12m-from-greylock-at-a-40m-valuation"
         },
         "members": 36,
         "newComments": 4,
