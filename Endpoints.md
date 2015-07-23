@@ -4,6 +4,28 @@
 * comment
 
 ### user
+**GET: /user/search/:fragment**  
+Search for users who belong to bantrs that have and email like the supplied email fragment.  
+Will only return values when the result set is less than 5 users.
+```json
+{
+	"meta": {
+		"code": 200
+	},
+	"data": [
+		{
+			"uid": "someuid",
+			"username": "erik",
+			"email": "erik@bantrs.com"
+		},
+		{
+			"uid": "someotheruid",
+			"username": "erikB",
+			"email": "erikB@gmail.com"
+		}
+	]
+}
+```
 
 **GET: /user/:username**
 
