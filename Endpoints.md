@@ -4,29 +4,6 @@
 * comment
 
 ### user
-**GET: /user/search/:fragment**  
-Search for users who belong to bantrs that have and email like the supplied email fragment.  
-Will only return values when the result set is less than 5 users.
-```json
-{
-	"meta": {
-		"code": 200
-	},
-	"data": [
-		{
-			"uid": "someuid",
-			"username": "erik",
-			"email": "erik@bantrs.com"
-		},
-		{
-			"uid": "someotheruid",
-			"username": "erikB",
-			"email": "erikB@gmail.com"
-		}
-	]
-}
-```
-
 **GET: /user/:username**
 
 Get basic information about a user.
@@ -489,5 +466,28 @@ Archive a room a user is a member of. _Requires authorized user._
         "code": 200
     },
     "data": null
+}
+```
+
+#search
+**GET: /search/user/:fragment**  
+Get usernames or emails that match the fragment supplied.  Return when result set is <= 10  
+```json
+{
+	"meta": {
+		"code": 200
+	},
+	"data": [
+		{
+			"uid": "someuid",
+			"username": "erik",
+			"email": "erik@bantrs.com"
+		},
+		{
+			"uid": "someotheruid",
+			"username": "eric",
+			"email": "hammertime@gmail.com"
+		}
+	]
 }
 ```
