@@ -2,6 +2,7 @@
 * user
 * room
 * comment
+* search
 
 ### user
 **GET: /user/:username**
